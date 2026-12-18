@@ -167,3 +167,22 @@ body{font-size:16px}
 .mbody .intro{padding-top:18px}
 .cta:focus-visible,.wordmark:focus-visible,summary:focus-visible{outline:2px solid var(--ouro2);outline-offset:4px}
 @media(max-width:600px){.wordmark{font-size:22px}}
+
+/* whatsapp */
+.ask{text-align:center;margin-top:48px}
+.ask p{font:600 26px/1.2 var(--serif);margin-bottom:18px}
+.wa-btn,.wa-float{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:600 14px/1 var(--sans);letter-spacing:.06em;border-radius:999px}
+.wa-btn svg,.wa-float svg{width:22px;height:22px;fill:currentColor;flex:none}
+.wa-btn{padding:16px 28px;color:var(--ouro2);border:1px solid var(--ouro);transition:background .2s,color .2s}
+.wa-btn:hover{background:var(--ouro2);color:var(--vinho)}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:45;padding:14px 20px;background:#1FAF54;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.wa-float:hover{background:#17924a}
+.wa-btn:focus-visible,.wa-float:focus-visible{outline:2px solid var(--ouro2);outline-offset:4px}
+@media(max-width:760px){.wa-float{right:14px;bottom:82px;padding:14px}.wa-float span{display:none}.wa-float svg{width:26px;height:26px}body{padding-bottom:150px}}
+
+/* logo */
+.wordmark{display:inline-flex;align-items:center;gap:12px}
+.wordmark img{width:52px;height:52px;display:block}
+.brand-logo{display:block;width:150px;height:150px;margin:0 auto 18px}
+@media(max-width:600px){.wordmark img{width:46px;height:46px}.wordmark{gap:10px;font-size:20px}}
+@media(max-width:360px){.wordmark span{display:none}}
