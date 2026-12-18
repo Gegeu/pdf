@@ -186,3 +186,14 @@ body{font-size:16px}
 .brand-logo{display:block;width:150px;height:150px;margin:0 auto 18px}
 @media(max-width:600px){.wordmark img{width:46px;height:46px}.wordmark{gap:10px;font-size:20px}}
 @media(max-width:360px){.wordmark span{display:none}}
+
+/* promoção */
+.price-call s,.callout s,.small-caps s{color:var(--creme);font-size:1.35em;letter-spacing:.06em;text-decoration:line-through;text-decoration-color:var(--ouro);text-decoration-thickness:2px;margin:0 .15em}
+.save{display:inline-block;font:700 12px/1 var(--sans);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#3a1008;background:linear-gradient(135deg,#CDA54F,#F1D58A);padding:9px 14px;border-radius:999px;white-space:nowrap}
+.price-call{align-items:center}
+.price-call .save{align-self:center}
+.inst{font-size:16px;color:var(--creme)}
+.inst b{color:var(--ouro2);font-weight:700}
+.callout .save{margin-bottom:10px}
+.offer .save{margin:14px 0 10px}
+.offer .inst{margin-top:22px}
